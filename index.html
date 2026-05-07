@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>KEV — v0</title>
+    <style>
+      :root { color-scheme: light dark; }
+      html, body { margin: 0; height: 100%; }
+      body {
+        font: 16px/1.5 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        display: grid; place-items: center;
+        background: canvas; color: canvastext;
+      }
+      main { max-width: 36rem; padding: 2rem; text-align: center; }
+      h1 { font-size: clamp(1.8rem, 4vw, 2.5rem); margin: 0 0 .5rem; }
+      p  { margin: .25rem 0; opacity: .85; }
+      code { font: 14px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; opacity: .7; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>hello, world</h1>
+      <p>v0 is live. Foundation deployed; product hypothesis incoming.</p>
+      <p><code id="build">build —</code></p>
+    </main>
+    <script>
+      document.getElementById("build").textContent =
+        "build " + (document.lastModified || new Date().toISOString());
+    </script>
+  </body>
+</html>
